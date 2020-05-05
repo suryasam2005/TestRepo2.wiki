@@ -15,3 +15,9 @@ sometimes you want to numbered lists:
 sometimes you want to bullet points:
 * start a line with star
 * start a line with star
+
+
+If you want embedded images this is how you do it:
+
+
+ 
